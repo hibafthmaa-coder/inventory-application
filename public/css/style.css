@@ -1,0 +1,120 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f7f4;
+  color: #333;
+}
+
+header {
+  background: #26734d;
+  color: white;
+  padding: 30px;
+  text-align: center;
+}
+
+main {
+  max-width: 1100px;
+  margin: 35px auto;
+  padding: 20px;
+}
+
+h2 {
+  margin-top: 35px;
+}
+
+.add-button,
+button {
+  display: inline-block;
+  background: #26734d;
+  color: white;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 5px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.categories {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.categories span {
+  background: #d9eee1;
+  padding: 12px 18px;
+  border-radius: 6px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  margin-top: 20px;
+}
+
+th,
+td {
+  padding: 13px;
+  border: 1px solid #ddd;
+  text-align: left;
+}
+
+th {
+  background: #e2eee6;
+}
+
+td form {
+  display: inline;
+}
+
+.delete-button {
+  background: #c0392b;
+}
+
+.form-container {
+  max-width: 500px;
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px #ddd;
+}
+
+label {
+  display: block;
+  margin-top: 15px;
+}
+
+input,
+textarea,
+select {
+  width: 100%;
+  padding: 11px;
+  margin-top: 7px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.form-container button {
+  margin-top: 20px;
+  width: 100%;
+}
+
+.form-container a {
+  display: inline-block;
+  margin-top: 20px;
+}
+
+@media (max-width: 700px) {
+  main {
+    overflow-x: auto;
+  }
+
+  table {
+    min-width: 700px;
+  }
+}

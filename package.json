@@ -1,0 +1,32 @@
+{
+  "name": "inventory-application",
+  "version": "1.0.0",
+  "description": "An inventory management application built using Node.js, Express, PostgreSQL and EJS.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hibafthmaa-coder/inventory-application.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/hibafthmaa-coder/inventory-application/issues"
+  },
+  "homepage": "https://github.com/hibafthmaa-coder/inventory-application#readme",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "ejs": "^7.0.2",
+    "express": "^5.3.0",
+    "pg": "^8.23.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}

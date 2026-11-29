@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grocery Inventory</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Grocery Store Inventory</h1>
+    <p>Manage your grocery products easily</p>
+  </header>
+
+  <main>
+    <a href="/new" class="add-button">+ Add New Product</a>
+
+    <h2>Categories</h2>
+
+    <div class="categories">
+      <% categories.forEach(category => { %>
+        <span><%= category.name %></span>
+      <% }) %>
+    </div>
+
+    <h2>All Products</h2>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Description</th>
+          <th>Category</th>
+          <th>Price</th>
+          <th>Quantity</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <% items.forEach(item => { %>
+          <tr>
+            <td><%= item.name %></td>
+            <td><%= item.description || "-" %></td>
+            <td><%= item.category_name %></td>
+            <td>₹<%= item.price %></td>
+            <td><%= item.quantity %></td>
+            <td>
+              <a href="/edit/<%= item.id %>">Edit</a>
+
+              <form action="/delete/<%= item.id %>" method="POST"
+                    onsubmit="return confirm('Delete this product?')">
+                <button type="submit" class="delete-button">Delete</button>
+              </form>
+            </td>
+          </tr>
+        <% }) %>
+      </tbody>
+    </table>
+  </main>
+
+</body>
+</html>

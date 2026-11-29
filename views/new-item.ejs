@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Add Product</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+  <main class="form-container">
+    <h1>Add New Product</h1>
+
+    <form action="/new" method="POST">
+
+      <label>Product Name</label>
+      <input type="text" name="name" required>
+
+      <label>Description</label>
+      <textarea name="description"></textarea>
+
+      <label>Price (₹)</label>
+      <input type="number" name="price" min="0.01" step="0.01" required>
+
+      <label>Quantity</label>
+      <input type="number" name="quantity" min="0" required>
+
+      <label>Category</label>
+      <select name="category_id" required>
+        <% categories.forEach(category => { %>
+          <option value="<%= category.id %>">
+            <%= category.name %>
+          </option>
+        <% }) %>
+      </select>
+
+      <button type="submit">Add Product</button>
+    </form>
+
+    <a href="/">Back to Inventory</a>
+  </main>
+
+</body>
+</html>
